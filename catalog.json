@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "publishedAt": "2026-12-24T23:25:41.685Z",
+  "store": {
+    "name": "spark.",
+    "tagline": "",
+    "theme": "black"
+  },
+  "heroIds": [
+    "posledni-spoj"
+  ],
+  "sections": [
+    {
+      "id": "horror",
+      "title": "Horror",
+      "subtitle": "",
+      "layout": "row",
+      "gameIds": [
+        "posledni-spoj"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "arcade",
+      "title": "Arcade",
+      "subtitle": "",
+      "layout": "row",
+      "gameIds": [
+        "planet-thieves"
+      ],
+      "hidden": false
+    }
+  ],
+  "games": [
+    {
+      "id": "planet-thieves",
+      "title": "Planet Thieves",
+      "tagline": "",
+      "description": "",
+      "tags": [
+        "Pixel",
+        "Arcade",
+        "Co-op"
+      ],
+      "status": "released",
+      "kind": "download",
+      "linkUrl": "",
+      "developer": "RPM Studios",
+      "releaseDate": "13.1 2027",
+      "cover": "",
+      "hero": "",
+      "screenshots": [],
+      "trailer": "",
+      "minimum": {
+        "os": "",
+        "cpu": "",
+        "gpu": "",
+        "ram": "",
+        "disk": ""
+      },
+      "recommended": {
+        "os": "",
+        "cpu": "",
+        "gpu": "",
+        "ram": "",
+        "disk": ""
+      },
+      "changelog": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-25",
+          "notes": ""
+        }
+      ],
+      "hidden": false,
+      "package": {
+        "version": "0.2.2",
+        "parts": [
+          {
+            "url": "https://github.com/matyasbb/spark/releases/download/game-planet-thieves/a0ba79665d650343-planet-thieves.part001",
+            "size": 59999536,
+            "sha256": "a0ba79665d650343c64b8a73e47ff066d45c20670e88648e4c255ba3e7b4b082"
+          }
+        ],
+        "size": 59999536,
+        "installedSize": 119302364,
+        "executable": "PlanetThieves.exe",
+        "args": ""
+      }
+    },
+    {
+      "id": "posledni-spoj",
+      "title": "Posledni Spoj",
+      "tagline": "",
+      "description": "",
+      "tags": [
+        "Horror",
+        "Psychologic"
+      ],
+      "status": "released",
+      "kind": "download",
+      "linkUrl": "",
+      "developer": "RPM Studios",
+      "releaseDate": "1.1 2027",
+      "cover": "https://github.com/matyasbb/spark/releases/download/launcher-media/7e323d3b72f53b10115bc932.png",
+      "hero": "https://github.com/matyasbb/spark/releases/download/launcher-media/275617595173bcb7b432335f.png",
+      "screenshots": [],
+      "trailer": "",
+      "minimum": {
+        "os": "",
+        "cpu": "",
+        "gpu": "",
+        "ram": "",
+        "disk": ""
+      },
+      "recommended": {
+        "os": "Windows 11",
+        "cpu": "",
+        "gpu": "GeForce GTX 1060",
+        "ram": "",
+        "disk": "2GB"
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-24",
+          "notes": ""
+        }
+      ],
+      "hidden": false,
+      "package": {
+        "version": "1.0",
+        "parts": [
+          {
+            "url": "https://github.com/matyasbb/spark/releases/download/game-posledni-spoj/f8f62f99fc79aa17-posledni-spoj.part001",
+            "size": 329207870,
+            "sha256": "f8f62f99fc79aa1787875bccdefe2da17a4b9ec6f188ac7e9bbf881644a8b47a"
+          }
+        ],
+        "size": 329207870,
+        "installedSize": 662555285,
+        "executable": "PosledniSpoj.exe",
+        "args": ""
+      }
+    }
+  ]
+}
