@@ -1,14 +1,15 @@
 {
   "schema": 1,
-  "revision": 1,
-  "publishedAt": "2026-12-24T23:25:41.685Z",
+  "revision": 2,
+  "publishedAt": "2026-12-25T20:42:10.851Z",
   "store": {
     "name": "spark.",
     "tagline": "",
     "theme": "black"
   },
   "heroIds": [
-    "posledni-spoj"
+    "posledni-spoj",
+    "planet-thieves"
   ],
   "sections": [
     {
@@ -48,8 +49,8 @@
       "linkUrl": "",
       "developer": "RPM Studios",
       "releaseDate": "13.1 2027",
-      "cover": "",
-      "hero": "",
+      "cover": "https://github.com/matyasbb/spark/releases/download/launcher-media/41f5e1d4d974923557765dc5.png",
+      "hero": "https://github.com/matyasbb/spark/releases/download/launcher-media/2ee2408ca722b33c39f015ae.png",
       "screenshots": [],
       "trailer": "",
       "minimum": {
@@ -68,6 +69,11 @@
       },
       "changelog": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-25",
+          "notes": "- Multiplayer Fix\n- Infinite Heist Mode"
+        },
+        {
           "version": "0.2.2",
           "date": "2026-12-25",
           "notes": ""
@@ -75,19 +81,20 @@
       ],
       "hidden": false,
       "package": {
-        "version": "0.2.2",
+        "version": "0.4.1",
         "parts": [
           {
-            "url": "https://github.com/matyasbb/spark/releases/download/game-planet-thieves/a0ba79665d650343-planet-thieves.part001",
-            "size": 59999536,
-            "sha256": "a0ba79665d650343c64b8a73e47ff066d45c20670e88648e4c255ba3e7b4b082"
+            "url": "https://github.com/matyasbb/spark/releases/download/game-planet-thieves/4621a689de666428-planet-thieves.part001",
+            "size": 62067391,
+            "sha256": "4621a689de666428fc2026a6c96f6dbb5aa4f81fc37ca01b07e66e68bcf0a4f2"
           }
         ],
-        "size": 59999536,
-        "installedSize": 119302364,
+        "size": 62067391,
+        "installedSize": 124018370,
         "executable": "PlanetThieves.exe",
         "args": ""
-      }
+      },
+      "origin": ""
     },
     {
       "id": "posledni-spoj",
@@ -142,7 +149,8 @@
         "installedSize": 662555285,
         "executable": "PosledniSpoj.exe",
         "args": ""
-      }
+      },
+      "origin": ""
     }
   ]
 }
