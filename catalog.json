@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "publishedAt": "2026-12-29T00:54:06.396Z",
+  "revision": 4,
+  "publishedAt": "2026-12-30T23:19:38.043Z",
   "store": {
     "name": "SPARK",
     "tagline": "",
@@ -9,7 +9,8 @@
   },
   "heroIds": [
     "posledni-spoj",
-    "planet-thieves"
+    "planet-thieves",
+    "alpen"
   ],
   "sections": [
     {
@@ -35,9 +36,65 @@
   ],
   "games": [
     {
+      "id": "alpen",
+      "title": "Alpen",
+      "tagline": "",
+      "description": "An Alpen Cabin Simulator",
+      "tags": [
+        "Chill",
+        "Simulator"
+      ],
+      "status": "early",
+      "kind": "download",
+      "linkUrl": "",
+      "developer": "RPM Studios",
+      "releaseDate": "1.1 2027",
+      "cover": "https://github.com/matyasbb/spark/releases/download/launcher-media/215ca5a3f6521497e5b3e291.png",
+      "hero": "https://github.com/matyasbb/spark/releases/download/launcher-media/21cd0a1524523dc02935c80f.png",
+      "screenshots": [],
+      "trailer": "",
+      "minimum": {
+        "os": "Windows 10",
+        "cpu": "",
+        "gpu": "",
+        "ram": "",
+        "disk": ""
+      },
+      "recommended": {
+        "os": "",
+        "cpu": "",
+        "gpu": "",
+        "ram": "",
+        "disk": ""
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-31",
+          "notes": ""
+        }
+      ],
+      "hidden": false,
+      "package": {
+        "version": "1.0",
+        "parts": [
+          {
+            "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/fdab34a32ff350d5-alpen.part001",
+            "size": 801519537,
+            "sha256": "fdab34a32ff350d5b22f0fb2fbcf9fcd8f11824bfff91356e57045ef218c8f4e"
+          }
+        ],
+        "size": 801519537,
+        "installedSize": 976346797,
+        "executable": "Alpen.exe",
+        "args": ""
+      },
+      "origin": ""
+    },
+    {
       "id": "planet-thieves",
       "title": "Planet Thieves",
-      "tagline": "",
+      "tagline": "Steal Planets!",
       "description": "",
       "tags": [
         "Pixel",
