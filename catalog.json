@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 4,
-  "publishedAt": "2026-12-30T23:19:38.043Z",
+  "revision": 5,
+  "publishedAt": "2027-01-01T14:32:42.401Z",
   "store": {
     "name": "SPARK",
     "tagline": "",
@@ -69,6 +69,11 @@
       },
       "changelog": [
         {
+          "version": "1.1",
+          "date": "2027-01-01",
+          "notes": ""
+        },
+        {
           "version": "1.0",
           "date": "2026-12-31",
           "notes": ""
@@ -76,18 +81,18 @@
       ],
       "hidden": false,
       "package": {
-        "version": "1.0",
+        "version": "1.1",
         "parts": [
           {
-            "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/fdab34a32ff350d5-alpen.part001",
-            "size": 801519537,
-            "sha256": "fdab34a32ff350d5b22f0fb2fbcf9fcd8f11824bfff91356e57045ef218c8f4e"
+            "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/5e2d29a6a6d49139-alpen.part001",
+            "size": 801612933,
+            "sha256": "5e2d29a6a6d49139168d0b46f5776cd7a089aa2dcd76ad42bfb0eae01348ae7d"
           }
         ],
-        "size": 801519537,
-        "installedSize": 976346797,
+        "size": 801612933,
+        "installedSize": 976393999,
         "executable": "Alpen.exe",
-        "args": ""
+        "args": "Patched Bugs"
       },
       "origin": ""
     },
