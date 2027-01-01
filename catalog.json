@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 5,
-  "publishedAt": "2027-01-01T14:32:42.401Z",
+  "revision": 6,
+  "publishedAt": "2027-01-01T15:13:54.461Z",
   "store": {
     "name": "SPARK",
     "tagline": "",
@@ -44,7 +44,7 @@
         "Chill",
         "Simulator"
       ],
-      "status": "early",
+      "status": "released",
       "kind": "download",
       "linkUrl": "",
       "developer": "RPM Studios",
