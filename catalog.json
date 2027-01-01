@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 6,
-  "publishedAt": "2027-01-01T15:13:54.461Z",
+  "revision": 7,
+  "publishedAt": "2027-01-01T20:05:11.265Z",
   "store": {
     "name": "SPARK",
     "tagline": "",
@@ -14,22 +14,14 @@
   ],
   "sections": [
     {
-      "id": "horror",
-      "title": "Horror",
+      "id": "rpm-studios",
+      "title": "RPM Studios",
       "subtitle": "",
       "layout": "row",
       "gameIds": [
+        "alpen",
+        "planet-thieves",
         "posledni-spoj"
-      ],
-      "hidden": false
-    },
-    {
-      "id": "arcade",
-      "title": "Arcade",
-      "subtitle": "",
-      "layout": "row",
-      "gameIds": [
-        "planet-thieves"
       ],
       "hidden": false
     }
@@ -69,6 +61,11 @@
       },
       "changelog": [
         {
+          "version": "1.2",
+          "date": "2027-01-01",
+          "notes": ""
+        },
+        {
           "version": "1.1",
           "date": "2027-01-01",
           "notes": ""
@@ -81,16 +78,21 @@
       ],
       "hidden": false,
       "package": {
-        "version": "1.1",
+        "version": "1.2",
         "parts": [
           {
-            "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/5e2d29a6a6d49139-alpen.part001",
-            "size": 801612933,
-            "sha256": "5e2d29a6a6d49139168d0b46f5776cd7a089aa2dcd76ad42bfb0eae01348ae7d"
+            "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/87962aac495c9e64-alpen.part001",
+            "size": 801811612,
+            "sha256": "87962aac495c9e64a1c2a815420f4bc045cd4985ab8bf4d2d26c4b59ed0528ea"
           }
         ],
-        "size": 801612933,
-        "installedSize": 976393999,
+        "index": {
+          "url": "https://github.com/matyasbb/spark/releases/download/game-alpen/517d6267b20cc1f6-alpen.index.json",
+          "size": 74851,
+          "sha256": "517d6267b20cc1f605989b6b65fa4fdddc1eacf6e3651469ad3f4b84d258546a"
+        },
+        "size": 801811612,
+        "installedSize": 976667960,
         "executable": "Alpen.exe",
         "args": "Patched Bugs"
       },
